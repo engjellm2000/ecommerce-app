@@ -1,0 +1,21 @@
+apm-server:
+  host: "apmServer:8200"
+
+auth:
+  secret_token: ""
+
+output.elasticsearch:
+  hosts: "http://elasticsearch_container:9200"
+  enabled: true
+  protocol: "http"
+  username: "elastic"
+  password: "${ELASTIC_PASSWORD}"
+  ssl.enabled: false
+
+monitoring.enabled: true
+
+monitoring.elasticsearch:
+  protocol: "http"
+  username: "elastic"
+  password: "${ELASTIC_PASSWORD}"
+  hosts: "http://elasticsearch_container:9200"

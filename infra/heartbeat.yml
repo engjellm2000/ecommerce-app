@@ -1,0 +1,80 @@
+heartbeat.config.monitors:
+  path: ${path.config}/monitors.d/*.yml
+  reload.enabled: false
+  reload.period: 5s
+
+heartbeat.monitors:
+  - type: http
+    id: api-gateway
+    name: API Gateway
+    schedule: "@every 5s"
+    hosts: ["http://192.168.0.42:4000/gateway-health"]
+    check.request.method: GET
+    check.response.status: [200]
+
+  - type: http
+    id: messaging
+    name: Messaging
+    schedule: "@every 5s"
+    hosts: ["http://192.168.0.42:4001/messaging-health"]
+    check.request.method: GET
+    check.response.status: [200]
+
+  - type: http
+    id: auth
+    name: Auth
+    schedule: "@every 5s"
+    hosts: ["http://192.168.0.42:4002/auth-health"]
+    check.request.method: GET
+    check.response.status: [200]
+
+  - type: http
+    id: users
+    name: Users
+    schedule: "@every 5s"
+    hosts: ["http://192.168.0.42:4003/user-health"]
+    check.request.method: GET
+    check.response.status: [200]
+
+  - type: http
+    id: offers
+    name: Offers
+    schedule: "@every 5s"
+    hosts: ["http://192.168.0.42:4004/offers-health"]
+    check.request.method: GET
+    check.response.status: [200]
+
+  - type: http
+    id: chatting
+    name: Chatting
+    schedule: "@every 5s"
+    hosts: ["http://192.168.0.42:4005/chat-health"]
+    check.request.method: GET
+    check.response.status: [200]
+
+  - type: http
+    id: orders
+    name: Orders
+    schedule: "@every 5s"
+    hosts: ["http://192.168.0.42:4006/order-health"]
+    check.request.method: GET
+    check.response.status: [200]
+
+  - type: http
+    id: reviews
+    name: Reviews
+    schedule: "@every 5s"
+    urls: ["http://192.168.0.42:4007/review-health"]
+    check.request.method: GET
+    check.response.status: [200]
+
+processors:
+  - add_cloud_metadata: ~
+  - add_docker_metadata: ~
+
+monitoring.enabled: true
+
+output.elasticsearch:
+  hosts: ["http://elasticsearch_container:9200"]
+  username: "elastic"
+  password: "${ELASTIC_PASSWORD}"

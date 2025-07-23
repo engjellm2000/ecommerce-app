@@ -1,0 +1,286 @@
+<div>
+  <div>
+    <div style="margin: 0 !important; padding: 0 !important;">
+      <div></div>
+      <table cellspacing="0" cellpadding="0" style="width: 100%; border-spacing: 0; border-collapse: collapse;">
+        <tbody>
+          <tr>
+            <td width="100%" align="center" valign="top" bgcolor="#f8f9fa" height="20"></td>
+          </tr>
+
+          <tr>
+            <td bgcolor="#f8f9fa" align="center" style="padding: 0px 15px 0px 15px;">
+              <table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 600px; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.08);">
+                <tbody>
+                  <tr>
+                    <td>
+                      <!-- Header with app logo -->
+                      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                        <tbody>
+                          <tr>
+                            <td align="center" style="padding: 40px 40px 20px 40px;">
+                              <a href="<%= appLink %>" target="_blank">
+                                <img src="<%= appIcon %>" width="70" border="0" style="vertical-align: middle; border-radius: 8px;"
+                                  class="CToWUd" data-bit="iit" />
+                              </a>
+                            </td>
+                          </tr>
+                          
+                          <!-- Cancellation Icon -->
+                          <tr>
+                            <td align="center" style="padding: 0 40px 20px 40px;">
+                              <div style="
+                                width: 80px; 
+                                height: 80px; 
+                                background: linear-gradient(135deg, #ff6b6b, #ee5a24); 
+                                border-radius: 50%; 
+                                display: inline-flex; 
+                                align-items: center; 
+                                justify-content: center;
+                                margin: 0 auto;
+                                box-shadow: 0 4px 20px rgba(255, 107, 107, 0.3);">
+                                <span style="color: white; font-size: 32px; font-weight: bold;">✕</span>
+                              </div>
+                            </td>
+                          </tr>
+                          
+                          <!-- Main heading -->
+                          <tr>
+                            <td align="center">
+                              <h1 style="
+                                padding: 0; 
+                                margin: 0; 
+                                font-size: 28px; 
+                                line-height: 140%; 
+                                font-family: 'Segoe UI', Arial, Helvetica, sans-serif; 
+                                color: #2c3e50; 
+                                text-align: center;
+                                font-weight: 700;">
+                                Porosia u Anulua
+                              </h1>
+                            </td>
+                          </tr>
+                          
+                          <tr>
+                            <td style="height: 10px; line-height: 10px;">&nbsp;</td>
+                          </tr>
+                          
+                          <!-- Subheading -->
+                          <tr>
+                            <td align="center">
+                              <h2 style="
+                                padding: 0; 
+                                margin: 0; 
+                                font-size: 18px; 
+                                line-height: 140%; 
+                                font-weight: 400; 
+                                font-family: 'Segoe UI', Arial, Helvetica, sans-serif; 
+                                color: #7f8c8d; 
+                                text-align: center;">
+                                Përshëndetje <%= buyerUsername %>, porosia juaj është anuluar nga <%= sellerUsername %>
+                              </h2>
+                            </td>
+                          </tr>
+                          
+                          <tr>
+                            <td style="height: 30px; line-height: 30px;">&nbsp;</td>
+                          </tr>
+                        </tbody>
+                      </table>
+
+                      <!-- Order Details Card -->
+                      <table border="0" valign="top" align="center" width="100%" 
+                        style="
+                          border-collapse: collapse; 
+                          text-align: left; 
+                          padding: 0 40px; 
+                          margin: 0;" 
+                        cellspacing="0" cellpadding="0">
+                        <tbody>
+                          <tr>
+                            <td style="
+                              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                              border-radius: 12px;
+                              padding: 30px;
+                              box-shadow: 0 6px 25px rgba(102, 126, 234, 0.15);">
+                              
+                              <!-- Order ID -->
+                              <div style="margin-bottom: 20px;">
+                                <p style="
+                                  margin: 0 0 5px 0;
+                                  font-size: 12px;
+                                  font-weight: 600;
+                                  text-transform: uppercase;
+                                  letter-spacing: 1px;
+                                  color: rgba(255,255,255,0.8);
+                                  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;">
+                                  ID e Porosisë
+                                </p>
+                                <p style="
+                                  margin: 0;
+                                  font-size: 16px;
+                                  font-weight: 700;
+                                  color: #ffffff;
+                                  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;">
+                                  #<%= orderId %>
+                                </p>
+                              </div>
+
+                              <!-- Gig Title -->
+                              <div style="margin-bottom: 15px;">
+                                <p style="
+                                  margin: 0 0 5px 0;
+                                  font-size: 12px;
+                                  font-weight: 600;
+                                  text-transform: uppercase;
+                                  letter-spacing: 1px;
+                                  color: rgba(255,255,255,0.8);
+                                  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;">
+                                  Shërbimi
+                                </p>
+                                <p style="
+                                  margin: 0;
+                                  font-size: 18px;
+                                  font-weight: 600;
+                                  color: #ffffff;
+                                  line-height: 140%;
+                                  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;">
+                                  <%= title %>
+                                </p>
+                              </div>
+
+                              <!-- Description -->
+                              <div>
+                                <p style="
+                                  margin: 0 0 5px 0;
+                                  font-size: 12px;
+                                  font-weight: 600;
+                                  text-transform: uppercase;
+                                  letter-spacing: 1px;
+                                  color: rgba(255,255,255,0.8);
+                                  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;">
+                                  Përshkrimi
+                                </p>
+                                <p style="
+                                  margin: 0;
+                                  font-size: 14px;
+                                  font-weight: 400;
+                                  color: rgba(255,255,255,0.95);
+                                  line-height: 150%;
+                                  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;">
+                                  <%= description %>
+                                </p>
+                              </div>
+                            </td>
+                          </tr>
+                          
+                          <tr>
+                            <td style="height: 30px; line-height: 30px;">&nbsp;</td>
+                          </tr>
+                        </tbody>
+                      </table>
+
+                      <!-- Action Button -->
+                      <table width="100%" align="center" style="
+                        margin: 0; 
+                        padding: 0 40px; 
+                        width: 100%; 
+                        border-collapse: collapse; 
+                        text-align: center;" 
+                        cellspacing="0" cellpadding="0">
+                        <tbody>
+                          <tr>
+                            <td align="center" style="text-align: center; padding: 0 0 30px 0;">
+                              <a href="<%= orderUrl %>" style="
+                                display: inline-block;
+                                background: linear-gradient(135deg, #4aa1f3, #2980b9);
+                                padding: 16px 40px;
+                                border-radius: 8px;
+                                text-align: center;
+                                font-size: 16px;
+                                line-height: 140%;
+                                font-weight: 600;
+                                font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+                                color: #ffffff;
+                                text-decoration: none;
+                                margin: 0;
+                                box-shadow: 0 4px 15px rgba(74, 161, 243, 0.3);
+                                transition: all 0.3s ease;"
+                                target="_blank">
+                                Shiko Detajet e Porosisë
+                              </a>
+                            </td>
+                          </tr>
+
+                          <!-- Info Box -->
+                          <tr>
+                            <td style="padding: 0 0 30px 0;">
+                              <div style="
+                                background: #f8f9fa;
+                                border-left: 4px solid #3498db;
+                                padding: 20px;
+                                border-radius: 8px;
+                                text-align: left;">
+                                <p style="
+                                  margin: 0 0 10px 0;
+                                  font-size: 14px;
+                                  font-weight: 600;
+                                  color: #2c3e50;
+                                  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;">
+                                  💡 Çfarë ndodh tani?
+                                </p>
+                                <p style="
+                                  margin: 0;
+                                  font-size: 14px;
+                                  font-weight: 400;
+                                  color: #5a6c7d;
+                                  line-height: 150%;
+                                  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;">
+                                  Pagesa juaj do të rimburstohet automatikisht brenda 3-5 ditëve pune. Ju mund të gjeni shërbime të tjera në platformën tonë.
+                                </p>
+                              </div>
+                            </td>
+                          </tr>
+
+                          <!-- Footer -->
+                          <tr>
+                            <td style="
+                              padding: 30px 0;
+                              border-top: 1px solid #e9ecef;
+                              text-align: center;">
+                              <p style="
+                                margin: 0 0 10px 0;
+                                font-size: 16px;
+                                font-weight: 600;
+                                color: #2c3e50;
+                                font-family: 'Segoe UI', Arial, Helvetica, sans-serif;">
+                                Na vjen keq për këtë përvojë!
+                              </p>
+                              <p style="
+                                margin: 0;
+                                font-size: 14px;
+                                font-weight: 400;
+                                color: #7f8c8d;
+                                line-height: 150%;
+                                font-family: 'Segoe UI', Arial, Helvetica, sans-serif;">
+                                Ekipi ynë është gjithmonë në shërbimin tuaj për çdo pyetje ose ndihmë.
+                              </p>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+          
+          <tr>
+            <td width="100%" align="center" valign="top" bgcolor="#f8f9fa" height="40"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

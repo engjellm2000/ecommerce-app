@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: messaging
+  namespace: production
+spec:
+  type: ClusterIP
+  selector:
+    app: messaging
+  ports:
+    - name: messaging
+      port: 4001
+      targetPort: 4001
+      protocol: TCP

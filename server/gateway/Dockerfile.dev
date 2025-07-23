@@ -1,0 +1,31 @@
+# Base image
+FROM node:22-alpine
+
+# Set working directory
+WORKDIR /app
+
+# Copy only what's needed for install first (faster rebuilds)
+COPY package*.json ./
+COPY tsconfig.json ./
+
+# Copy .env if you're using it in config
+COPY .env .env
+
+# Install dependencies
+RUN npm ci
+
+# Install global tools needed for development
+RUN npm install -g ts-node typescript nodemon npm@latest
+
+# Copy application source
+COPY src ./src
+COPY tools ./tools
+
+# Set environment
+ENV NODE_ENV=development
+
+# Expose the app port
+EXPOSE 4001
+
+# Default command
+CMD [ "npm", "run", "dev" ]
