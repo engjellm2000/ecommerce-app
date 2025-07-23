@@ -39,7 +39,7 @@ pipeline {
           }
         }
 
-        git branch: 'main', credentialsId: 'github', url: 'https://github.com/engjellm2000/offers'
+        git branch: 'main', credentialsId: 'github', url: 'https://github.com/engjellm2000/ecommerce-app/tree/main/server/offers'
         sh 'npm install'
       }
     }
