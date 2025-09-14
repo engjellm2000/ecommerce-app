@@ -56,7 +56,7 @@ spec:
               valueFrom:
                 secretKeyRef:
                   name: app-backend-secret
-                  key: mongo-database-url
+                  key: orders-db
             - name: CLOUD_NAME
               valueFrom:
                 secretKeyRef:

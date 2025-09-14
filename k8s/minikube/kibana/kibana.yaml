@@ -4,6 +4,7 @@ metadata:
   name: kibana
   namespace: production
 spec:
+  serviceName: kibana
   replicas: 1
   selector:
     matchLabels:
@@ -47,10 +48,10 @@ spec:
                   name: app-backend-secret
                   key: kibana-encryption-key
           volumeMounts:
-          - name: kibana-config
-            mountPath: /usr/share/kibana/config/kibana.yml
-            subPath: kibana.yml
+            - name: kibana-config
+              mountPath: /usr/share/kibana/config/kibana.yml
+              subPath: kibana.yml
       volumes:
         - name: kibana-config
           configMap:
-            name: kibana-config 
+            name: kibana-config

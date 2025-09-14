@@ -32,17 +32,23 @@ pipeline {
       steps {
         sh "[ -d pipeline ] || mkdir pipeline"
         dir("pipeline") {
-          git branch: 'main', credentialsId: 'github', url: 'https://github.com/engjellm2000/jenkins'
-          script {
-            groovyMethods = load("functions.groovy")
-            echo "groovyMethods loaded? => ${groovyMethods != null}"
-          }
+            git branch: 'main', credentialsId: 'github', url: 'https://github.com/engjellm2000/jenkins'
+            script {
+                groovyMethods = load("functions.groovy")
+                echo "groovyMethods loaded? => ${groovyMethods != null}"
+            }
         }
 
-        git branch: 'main', credentialsId: 'github', url: 'https://github.com/engjellm2000/ecommerce-app/tree/main/server/reviews'
-        sh 'npm install'
+        // Clone the main repository without the /tree/main path
+        git branch: 'main', credentialsId: 'github', url: 'https://github.com/engjellm2000/ecommerce-app.git'
+
+        // Navigate to the 'server/reviews' directory and install dependencies
+        dir('server/reviews') {
+            sh 'npm install'
+        }
       }
     }
+
 
     stage("Build and Push") {
       steps {
