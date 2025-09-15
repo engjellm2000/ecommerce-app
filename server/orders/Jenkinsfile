@@ -81,7 +81,7 @@ pipeline {
           contextName: 'minikube',
           credentialsId: 'jenkins-k8s-token',
           namespace: '',
-          serverUrl: 'https://172.22.18.25:8443'
+          serverUrl: 'https://192.168.2.128:8443'
         ]]) {
           script {
             def pods = groovyMethods.findPodsFromName("${namespace}", "${serviceName}")
