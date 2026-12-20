@@ -1,0 +1,5 @@
+# credentials never belong in the repository
+.env
+backend-secrets.yaml
+*.key
+secrets.md
